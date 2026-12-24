@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed Essam · Odoo Developer</title>
+<meta name="description" content="Mohamed Essam, Odoo developer based in Cairo.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%238a1e2d'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='15' font-weight='700' text-anchor='middle' fill='%23f6ead3'%3EME%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="Mohamed Essam · Odoo Developer">
+<meta property="og:description" content="Odoo developer based in Cairo, with Node.js backend experience.">
+<link rel="stylesheet" href="css/styles.css">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<header class="top">
+  <a href="#home" class="brand">Mohamed Essam</a>
+  <nav aria-label="Main">
+    <a href="#about">About</a><a href="#work">Projects</a><a href="#journey">Experience</a><a href="#contact">Contact</a>
+    <button id="theme" type="button" aria-label="Switch color theme">Light</button>
+  </nav>
+</header>
+
+<main>
+  <!-- The text of every section comes from js/content.js -->
+  <section id="home" class="hero">
+    <div class="intro"></div>
+    <figure class="portrait">
+      <img class="me" src="assets/images/profile.webp" width="960" height="1010" alt="Mohamed Essam smiling, in glasses and a burgundy pullover">
+    </figure>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About me</h2>
+    <div>
+      <p class="statement"></p>
+      <dl class="facts"></dl>
+    </div>
+  </section>
+
+  <section id="work" class="work">
+    <h2>Projects</h2>
+  </section>
+
+  <section id="journey" class="journey">
+    <h2>Experience and education</h2>
+    <ol></ol>
+  </section>
+
+  <section class="skills">
+    <h2>Skills</h2>
+    <ul></ul>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Get in touch</h2>
+    <p class="pitch"></p>
+    <a class="mail"></a>
+    <div class="actions"><button class="btn" id="copy" type="button">Copy email</button></div>
+  </section>
+</main>
+<footer><span>Mohamed Essam, Cairo</span><a href="#home">Back to top</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="js/content.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
