@@ -233,7 +233,7 @@ h1 {
 /* ---------- Projects ---------- */
 .project {
   position: sticky;
-  top: 6vh;
+  top: var(--stick, 6vh);
   display: grid;
   grid-template-columns: 1fr 1.1fr;
   gap: clamp(1.5rem,4vw,4rem);
@@ -458,11 +458,11 @@ footer {
     max-width: 15rem;
   }
   .project {
-    position: static;
-    margin-bottom: 1.5rem;
+    min-height: 0;
+    margin-bottom: 8vh;
   }
   .visual {
-    height: 17rem;
+    height: 15rem;
   }
   .term {
     padding: 1.25rem;

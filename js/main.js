@@ -115,6 +115,14 @@ copy.addEventListener('click', async () => {
   setTimeout(() => (copy.textContent = 'Copy email'), 2500);
 });
 
+// Stacked project cards: a card taller than the screen scrolls until its end shows, then sticks
+const cards = [...document.querySelectorAll('.project')];
+const setStick = () => cards.forEach((card) => {
+  card.style.setProperty('--stick', `${Math.min(innerHeight * 0.06, innerHeight - card.offsetHeight - 12)}px`);
+});
+new ResizeObserver(setStick).observe(document.querySelector('.work'));
+addEventListener('resize', setStick);
+
 // Motion only; the page is complete without it
 if (window.gsap) {
   gsap.registerPlugin(ScrollTrigger);
